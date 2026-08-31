@@ -1,0 +1,5 @@
+taipy
+python-pptx
+opencv-python-headless
+numpy
+pillow
